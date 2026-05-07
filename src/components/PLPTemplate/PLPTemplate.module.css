@@ -1,0 +1,26 @@
+.shell {
+  width: 390px;
+  min-height: 100vh;
+  background: var(--color-bg-primary);
+  font-family: var(--font-family-sans), system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.stickyHeader {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-bg-primary);
+}
+
+.slot {
+  flex: 1;
+  background: var(--color-bg-tertiary);
+  padding: var(--space-16);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-16);
+  align-content: start;
+}

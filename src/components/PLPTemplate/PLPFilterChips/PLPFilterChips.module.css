@@ -1,0 +1,76 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-16);
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  font-family: var(--font-family-sans), system-ui, sans-serif;
+}
+
+.row::-webkit-scrollbar {
+  display: none;
+}
+
+.filterBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-chip-border, rgba(2, 6, 12, 0.15));
+  border-radius: var(--radius-10);
+  color: var(--color-icon-primary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  height: 36px;
+  padding: var(--space-8) var(--space-12);
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-chip-border, rgba(2, 6, 12, 0.15));
+  border-radius: var(--radius-10);
+  cursor: pointer;
+  flex-shrink: 0;
+  font-family: inherit;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.chip--active {
+  background: var(--color-bg-accent-primary);
+  border-color: var(--color-border-accent-primary);
+}
+
+.chipLabel {
+  font-size: var(--font-size-label-2);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-label-2);
+  letter-spacing: var(--letter-spacing-label-2);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.chip--active .chipLabel {
+  color: var(--color-text-accent-primary);
+}
+
+.newBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 18px;
+  padding: 0 var(--space-6);
+  background: linear-gradient(135deg, var(--color-blue-500), var(--color-blue-700));
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-micro);
+  font-weight: var(--font-weight-semi-bold);
+  color: #ffffff;
+  white-space: nowrap;
+  flex-shrink: 0;
+}

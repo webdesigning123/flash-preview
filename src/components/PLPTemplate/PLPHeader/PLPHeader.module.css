@@ -1,0 +1,54 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 var(--space-12);
+  font-family: var(--font-family-sans), system-ui, sans-serif;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.iconBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--color-bg-secondary);
+  border: none;
+  border-radius: var(--radius-full);
+  color: var(--color-icon-primary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.iconBtn:hover {
+  background: var(--color-bg-tertiary);
+}
+
+.titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.categoryName {
+  font-size: var(--font-size-label-2);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-label-2);
+  letter-spacing: var(--letter-spacing-label-2);
+  color: var(--color-text-primary);
+}
+
+.itemCount {
+  font-size: var(--font-size-label-3);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-label-3);
+  letter-spacing: var(--letter-spacing-label-3);
+  color: var(--color-text-secondary);
+}

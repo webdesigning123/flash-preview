@@ -1,0 +1,23 @@
+.statusBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 47px;
+  padding: 0 var(--space-16);
+  font-family: var(--font-family-sans), system-ui, sans-serif;
+}
+
+.time {
+  font-size: var(--font-size-label-2);
+  font-weight: var(--font-weight-semi-bold);
+  line-height: var(--line-height-label-2);
+  color: var(--color-text-primary);
+  letter-spacing: var(--letter-spacing-label-2);
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  color: var(--color-text-primary);
+}

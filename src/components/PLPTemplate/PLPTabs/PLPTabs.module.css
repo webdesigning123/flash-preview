@@ -1,0 +1,72 @@
+.wrapper {
+  position: relative;
+  border-bottom: 1px solid var(--color-border-quaternary);
+}
+
+.tabList {
+  display: flex;
+  align-items: flex-end;
+  padding-top: var(--space-8);
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  font-family: var(--font-family-sans), system-ui, sans-serif;
+}
+
+.tabList::-webkit-scrollbar {
+  display: none;
+}
+
+.tab {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 0 var(--space-16);
+  height: 36px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+  font-family: inherit;
+}
+
+.tab--active {
+  color: var(--color-text-primary);
+}
+
+.label {
+  font-size: var(--font-size-label-2);
+  font-weight: var(--font-weight-semi-bold);
+  line-height: var(--line-height-label-2);
+  letter-spacing: var(--letter-spacing-label-2);
+  white-space: nowrap;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.tab--active .label {
+  font-weight: var(--font-weight-bold);
+}
+
+.underline {
+  display: block;
+  width: 64px;
+  height: 2px;
+  background: var(--color-text-primary);
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.fadeRight {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 48px;
+  height: 100%;
+  background: linear-gradient(to right, transparent, var(--color-bg-primary));
+  pointer-events: none;
+}
